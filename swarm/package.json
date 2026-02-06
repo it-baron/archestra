@@ -1,0 +1,29 @@
+{
+  "name": "archestra-swarm",
+  "version": "0.1.0",
+  "description": "Multi-agent developer swarm orchestrator built on top of Archestra",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "archestra-swarm": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "pino": "^10.1.0",
+    "pino-pretty": "^13.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.2",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "AGPL-3.0"
+}
